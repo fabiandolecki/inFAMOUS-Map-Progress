@@ -10,6 +10,9 @@ The goal is to understand how visible models and collision line up in the first 
 | Coverage | 10,506 unique non-calibration matches | 561 surface samples remain |
 | [Collision](EC_COLLISION.md) | Five sectors, 887 merged records, 312 embedded records | 499 active planes omitted from polygon export |
 
+## Seen in the running game
+[RUNTIME_COLLISION_AND_MODELS.md](RUNTIME_COLLISION_AND_MODELS.md) by Steammaker212: what the collision tree means, where the sectors stand, which functions ask the collision, and the programs that choose what is drawn. Its tool is in [Collision Tools](https://github.com/fabiandolecki/inFAMOUS-Collision-Tools).
+
 ## What to verify next
 
 A32 instance 870 is a useful negative test. Its local collision agrees with parts of the model, but none of four placement variants matched the merged collision. Applying the same transform to both would hide any placement error.
