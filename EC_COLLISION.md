@@ -1,5 +1,7 @@
 # BCUS98119 native collision and scene checks
 
+**Follow-up** — [Independent C18 pier collision](C18_PIER_COLLISION.md) covers the count-driven query, the rejected station sign replacement and the 107-record offline package. The original five-sector results below remain the baseline.
+
 This study reads five original staged XPPs. Reproduce from aftershock-mod with Python and NumPy. It does not open any archive, patch data, launch the emulator or write to game directories.
 
 ~~~powershell

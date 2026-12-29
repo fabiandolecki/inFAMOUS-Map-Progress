@@ -2,6 +2,12 @@
 
 The goal is to understand how visible models and collision line up in the first game before assessing whether a second-game map could work. No cross-game transfer has been demonstrated.
 
+## C18 pier collision · offline validation passed
+
+A new 180 × 180 × 60 box now fits in a reconstructed C18 package as record 106. All 106 original records survived the change. The proposed platform sits on the open boardwalk near the pier lamp, about 60.85 units above the deck.
+
+[Read the placement, engine evidence and validation results](C18_PIER_COLLISION.md). The next step is a clean RPCS3 baseline. The expanded package has yet to be tested in game.
+
 ## 25 December 2026 checkpoint
 
 | Area | Recorded result | Remaining question |
